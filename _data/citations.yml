@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-12-04'
+  last_updated: '2026-12-11'
 papers:
   VUWUWPcAAAAJ:2osOgNQ5qMEC:
-    citations: 4
+    citations: 3
     title: Flexible hypervelocity impact shield by dragon skin bumper and hybrid fabric rear wall
     year: '2019'
   VUWUWPcAAAAJ:9yKSN-GCB0IC:
@@ -42,11 +42,11 @@ papers:
     title: Improving the performance of production scheduling for open pit mines using cutting planes with additional variables
     year: '2025'
   VUWUWPcAAAAJ:qjMakFHDy7sC:
-    citations: 72
+    citations: 70
     title: Behavior of Shear Thickening Fluid (STF) impregnated fabric composite rear wall under hypervelocity impact
     year: '2018'
   VUWUWPcAAAAJ:u-x6o8ySG0sC:
-    citations: 41
+    citations: 40
     title: Multi-functional aramid/epoxy composite for stealth space hypervelocity impact shielding system
     year: '2018'
   VUWUWPcAAAAJ:u5HHmVD_uO8C:
@@ -58,6 +58,6 @@ papers:
     title: Production scheduling of open pit mines using new cutting planes
     year: '2024'
   VUWUWPcAAAAJ:zYLM7Y9cAGgC:
-    citations: 4
+    citations: 3
     title: Polybenzimidazole (PBI) coated CFRP composite as a front bumper shield for hypervelocity impact resistance in low earth orbit (LEO) environment
     year: '2018'
